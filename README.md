@@ -49,7 +49,7 @@ The timer approximates the ~1,000 ft descent target without needing an altitude 
 3. Upload, connect the LiPo, and press the button about 10 minutes before launch.
 
 ## Results
-- The balloon passed 100,000 ft. [Verify: exact peak altitude]
+- The balloon passed 100,000 ft.
 - The payload landed in a forest and was recovered. The AirTag started reporting once the team got close.
 
 ## Status
